@@ -19,14 +19,17 @@ ONLYOFFICE Spreadsheet Editor (cleaning, pivot tables, charts), MySQL
 ## Questions and findings
 ### 1. Do students who finished the test prep course score higher?
 Students who completed the test preparation course scored higher on average in all three subjects, with the biggest gap in writing (74.4 vs 64.5).
+
 ![Average scores by test prep](images/Test_Prep_Avg_Scores.png)
 
 ### 2. Do scores differ by lunch type (free/reduced vs standard)?
 Students with standard lunch scored higher than students with free/reduced lunch in all three subjects. The gap was biggest in math (70.0 vs 58.9). This shows a link, but it doesn't prove that lunch causes the difference.
+
 ![Average scores by Lunch](images/Lunch_Type_Avg_Scores.png)
 
 ### 3. Which group (A to E) has the highest average scores?
 Group E had the highest average scores in all three subjects (73.8 in math), and Group A had the lowest. The dataset doesn't explain what the groups mean, and the group sizes differ (89 to 319 students).
+
 ![Average scores by Group](images/Avg_Scores_Group.png)
 
 ## What I learned
