@@ -37,6 +37,14 @@ Group E had the highest average scores in all three subjects (73.8 in math), and
 - Showing a pattern is not the same as proving a cause, and the data only shows patterns.
 - Checking my cleaning against the original data helped me catch a mistake.
 - Deepened my understanding of SQL basics(GROUP BY, AVG, ROUND) and learned how to import cleaned data from OnlyOffice Spreadsheet Editor (as a .csv) into MySQL.
+
+## How to run the SQL
+1. Open MySQL Workbench and run the first part of
+   `student_performance_analysis.sql` (it creates the `student_db` database).
+2. Right-click `student_db` → Table Data Import Wizard → choose
+   `StudentsPerformance_cleaned.csv` → select **Create new table** and name it
+   `students` → finish.
+3. Run the 3 question queries.
  
 ## Files
 - StudentsPerformance.csv (original)
